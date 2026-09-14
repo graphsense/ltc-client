@@ -3,6 +3,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [26.09.0] - 2026-09-14
+### Changed
+- update to v0.21.5.8
+
 ## [26.08.0] - 2026-08-02
 ### Changed
 - update to v0.21.5.6
