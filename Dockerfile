@@ -52,5 +52,10 @@ RUN useradd -r -u $UID dockeruser && \
         libminiupnpc17 \
         libssl-dev
 
+# Security updates of the base image's packages
+RUN apt-get update && \
+    apt-get upgrade -y --no-install-recommends && \
+    rm -rf /var/lib/apt/lists/*
+
 USER dockeruser
 CMD ["litecoind", "-conf=/opt/graphsense/client.conf", "-datadir=/opt/graphsense/data", "-rest"]

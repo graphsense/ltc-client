@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [26.12.0] - 2026-12-22
+### Changed
+- rebuilt with the current Ubuntu 24.04 security updates (apt, glibc, OpenSSL,
+  shadow and others); same Litecoin Core v0.21.5.8
+
 ## [26.09.0] - 2026-09-14
 ### Changed
 - update to v0.21.5.8
